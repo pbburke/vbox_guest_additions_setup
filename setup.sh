@@ -69,8 +69,10 @@ fi
 wget https://download.virtualbox.org/virtualbox/7.2.4/VBoxGuestAdditions_7.2.4.iso
 
 # mount iso
+mount VBoxGuestAdditions_7.2.4.iso /mnt 
 
 # run VBoxLinuxAdditions.run
+/mnt/VBoxLinuxAdditions.run
 
 #
 # post setup
