@@ -51,7 +51,7 @@ else
 fi
 
 # secure boot check 
-SECUREBOOT = false
+SECUREBOOT=false
 
 # virtualbox version check
 
