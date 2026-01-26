@@ -61,7 +61,7 @@ SECUREBOOT=false
 
 # install prereqs
 
-if [ "$DISTRO" == "Fedora Linux" ]; then
+if [ "$DISTRO" == "Fedora Linux" ] || [ "$DISTRO" == "Red Hat Enterprise Linux" ]; then
     dnf install kernel-devel kernel-headers wget -y
 fi
 
